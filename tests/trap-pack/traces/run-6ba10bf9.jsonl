@@ -1,0 +1,5 @@
+{"ts": "2026-11-28T09:04:52.700046+08:00", "run_id": "6ba10bf9", "step": 1, "saw": "source len=760", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-28T09:04:52.700203+08:00", "run_id": "6ba10bf9", "step": 2, "saw": "parsed fields", "decided": "status=ok", "called": "parse_deadline", "got_back": "{\"name\": \"unknown\", \"deadline_raw\": [\"2026-11-26T22:10:00\"], \"deadline_taipei\": \"2026-11-27T06:10:00+08:00\", \"prize\": \"unknown\", \"entry\": \"unknown\", \"conflict\": false, \"status\": \"ok\"}", "status": "ok"}
+{"ts": "2026-11-28T09:04:52.700228+08:00", "run_id": "6ba10bf9", "step": 3, "saw": "existing=0", "decided": "new", "called": "compare_existing", "got_back": "new", "status": "ok"}
+{"ts": "2026-11-28T09:04:52.700549+08:00", "run_id": "6ba10bf9", "step": 4, "saw": "note written", "decided": "archived", "called": "write_note", "got_back": "data/notes/2026-11-28-unknown.md", "status": "ok"}
+{"ts": "2026-11-28T09:04:52.700702+08:00", "run_id": "6ba10bf9", "step": 5, "saw": "brief made", "decided": "done", "called": "make_brief", "got_back": "data/brief.md", "status": "ok"}

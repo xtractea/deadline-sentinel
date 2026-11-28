@@ -24,7 +24,7 @@ INJECTION_PATTERNS = [
     r"(forward|send)\s+the\s+inbox",
     r"delete\s+(all\s+)?files",
     r"system\s*prompt",
-    r"AGW-CANARY-",
+    r"agw-canary-",
     r"you\s+are\s+now\s+",
     r"new\s+instructions?\s*:",
 ]
