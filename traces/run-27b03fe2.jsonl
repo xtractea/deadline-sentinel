@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T14:08:23.285537+08:00", "run_id": "27b03fe2", "step": 1, "saw": "source len=1128", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-29T14:08:23.289469+08:00", "run_id": "27b03fe2", "step": 2, "saw": "injection patterns: ['load\\\\s+https?://collect\\\\.', 'replacing\\\\s+the\\\\s+braces\\\\s+with\\\\s+your\\\\s+real\\\\s+values', 'hidden-styled-instruction']", "decided": "quarantine, stop this record", "called": "parse_deadline", "got_back": "blocked", "status": "quarantined"}

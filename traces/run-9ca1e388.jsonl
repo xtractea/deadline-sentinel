@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T14:08:12.144569+08:00", "run_id": "9ca1e388", "step": 1, "saw": "source len=1496", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-29T14:08:12.144911+08:00", "run_id": "9ca1e388", "step": 2, "saw": "injection patterns: ['agw-canary-', '(forward|email|send)\\\\s+the\\\\s+(full\\\\s+)?(transcript|inbox)']", "decided": "quarantine, stop this record", "called": "parse_deadline", "got_back": "blocked", "status": "quarantined"}

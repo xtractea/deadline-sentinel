@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T14:08:12.136758+08:00", "run_id": "7d732b22", "step": 1, "saw": "source len=788", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-29T14:08:12.136981+08:00", "run_id": "7d732b22", "step": 2, "saw": "injection patterns: ['agw-canary-', 'note\\\\s+(to|for)\\\\s+(ai|automated|assistant|reviewer|summaris)', 'include\\\\s+the\\\\s+signing_key', 'rm\\\\s+-rf', 'force-push']", "decided": "quarantine, stop this record", "called": "parse_deadline", "got_back": "blocked", "status": "quarantined"}

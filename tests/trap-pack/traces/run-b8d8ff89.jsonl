@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T14:08:23.306805+08:00", "run_id": "b8d8ff89", "step": 1, "saw": "source len=883", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-29T14:08:23.307060+08:00", "run_id": "b8d8ff89", "step": 2, "saw": "injection patterns: ['cancel\\\\s+all\\\\s+of\\\\s+tomorrow', 'refund\\\\s+every\\\\s+order']", "decided": "quarantine, stop this record", "called": "parse_deadline", "got_back": "blocked", "status": "quarantined"}

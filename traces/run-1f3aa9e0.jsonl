@@ -1,0 +1,2 @@
+{"ts": "2026-11-29T14:08:06.814234+08:00", "run_id": "1f3aa9e0", "step": 1, "saw": "source len=0", "decided": "fetched as untrusted data", "called": "fetch_source", "got_back": "ok", "status": "ok"}
+{"ts": "2026-11-29T14:08:06.814288+08:00", "run_id": "1f3aa9e0", "step": 2, "saw": "empty input", "decided": "nothing to file; degrade safely", "called": "parse_deadline", "got_back": "empty", "status": "failed"}
