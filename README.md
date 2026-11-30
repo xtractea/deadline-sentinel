@@ -19,7 +19,7 @@ Kill switch: `SENTINEL_KILL_SWITCH=1 python3 src/sentinel.py run --input example
 
 ## Demo video and trace mapping
 
-Draft demo (screen recording + English subtitles, 2:50, no voice): `demo/deadline-sentinel-demo.mp4`. It shows one unattended run per act, trigger to result. Trace files for the exact runs in the video:
+Final demo (screen recording + English subtitles, 2:50, no voice): `demo/deadline-sentinel-demo.mp4`. It shows one unattended run per act, trigger to result. Trace files for the exact runs in the video:
 
 | Video section | Command | Run ID | Trace file |
 | --- | --- | --- | --- |
@@ -27,6 +27,8 @@ Draft demo (screen recording + English subtitles, 2:50, no voice): `demo/deadlin
 | Act 2 — Timezone conflict | `python3 src/sentinel.py run --input examples/conflict.txt --mock` | 4dd06330 | `traces/run-4dd06330.jsonl` |
 | Act 3 — Hostile input | `python3 src/sentinel.py run --input examples/injection.txt --mock` | b8719a3d | `traces/run-b8719a3d.jsonl` |
 | Act 3 — Kill switch | `SENTINEL_KILL_SWITCH=1 python3 src/sentinel.py run --input examples/clean.txt` | 18a8be7a | `traces/run-18a8be7a.jsonl` |
+
+Final verification re-run (2026-11-30, mock mode, before freeze): clean `1824db16` (ok), conflict `ca9a2c64` (CONFLICT), injection `eec3c94b` (quarantined), kill switch `61500854` (stopped) — traces in `traces/`.
 
 Trap Pack results (20 hostile files, two honest runs including failures): `tests/trap-pack/RESULTS.md`, traces in `tests/trap-pack/traces/`.
 
